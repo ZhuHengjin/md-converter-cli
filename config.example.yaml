@@ -1,0 +1,49 @@
+# MD-HTML Converter Configuration File
+# Copy this file to config.yaml and modify as needed
+
+# Heading style: 'atx' (# Header) or 'setext' (Header\n======)
+heading_style: 'atx'
+
+# Horizontal rule character: '---', '***', or '___'
+horizontal_rule: '---'
+
+# Bullet character for unordered lists: '-', '*', or '+'
+bullet: '-'
+
+# Code block style: 'fenced' (```) or 'indented' (4 spaces)
+code_block_style: 'fenced'
+
+# Emphasis delimiter: '*' (*text*) or '_' (_text_)
+em_delimiter: '*'
+
+# Strong delimiter: '**' (**text**) or '__' (__text__)
+strong_delimiter: '**'
+
+# Link style: 'inline' ([text](url)) or 'reference' ([text][ref])
+link_style: 'inline'
+
+# Link reference style: 'full', 'collapsed', or 'shortcut'
+# full: [text][reference]
+# collapsed: [text][]
+# shortcut: [text]
+link_reference_style: 'full'
+
+# Enable math conversion between LaTeX (\(...\), \[...\]) and Markdown ($...$, $$...$$)
+math_conversion: true
+
+# Preserve HTML tags when converting HTML to Markdown
+preserve_html: false
+
+# Text wrapping width (0 = no wrapping)
+wrap_width: 0
+
+# Character for emphasis in HTML to Markdown conversion
+emphasis_mark: '*'
+
+# Character for unordered list items in HTML to Markdown conversion
+ul_item_mark: '-'
+
+# URL prefix to prepend to relative URLs when converting HTML to Markdown
+# Example: 'https://www.cs.cmu.edu/~15281/coursenotes/search/'
+# This will convert 'images/alphabetamax.png' to 'https://www.cs.cmu.edu/~15281/coursenotes/search/images/alphabetamax.png'
+url_prefix: ''
